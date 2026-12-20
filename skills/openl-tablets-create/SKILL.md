@@ -19,7 +19,9 @@ allowed-tools: Bash Read Write Edit
 uv tool install git+https://github.com/SzTk/openl-tablets-tool
 ```
 
-**スキーマ参照**: 作業前に `skills/openl-lib/SCHEMA.md` を Read して JSON 構造・型記法・制約を確認すること。
+**スキーマ参照**: 作業前に、この `SKILL.md` があるディレクトリを基準に `../openl-lib/SCHEMA.md` を Read して、JSON 構造・型記法・制約を確認すること。作業ディレクトリからの相対パスではない。
+
+`gh skill install` で単体インストールした場合は、`metadata.github-ref` が示す版の [配布元リポジトリ](https://github.com/SzTk/openl-tablets-tool) にある `skills/openl-lib/SCHEMA.md` を参照する。`--from-local` でインストールした場合は、`metadata.local-path` のディレクトリを基準に `../openl-lib/SCHEMA.md` を参照する。
 
 ## テーブル設計の考え方
 

@@ -108,7 +108,9 @@ openl write <JSONファイルパス> --out <元ファイル名>_edited.xlsx
 
 ## JSON スキーマ
 
-JSON 構造・型記法・制約の詳細は `skills/openl-lib/SCHEMA.md` を Read して参照すること。
+JSON 構造・型記法・制約の詳細は、この `SKILL.md` があるディレクトリを基準に `../openl-lib/SCHEMA.md` を Read して確認すること。作業ディレクトリからの相対パスではない。
+
+`gh skill install` で単体インストールした場合は、`metadata.github-ref` が示す版の [配布元リポジトリ](https://github.com/SzTk/openl-tablets-tool) にある `skills/openl-lib/SCHEMA.md` を参照する。`--from-local` でインストールした場合は、`metadata.local-path` のディレクトリを基準に `../openl-lib/SCHEMA.md` を参照する。
 
 ## 注意事項
 
